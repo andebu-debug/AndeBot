@@ -14,6 +14,7 @@ export const KUNNSKAP = `
 - Formål: gi et tilbud til alle som vil spille fotball, tilpasset ønsker, behov og ambisjoner. Hovedmål: trivsel, respekt, vennskap og trygghet – en trygg breddeklubb.
 - Utmerkelser: Årets Fair Play-klubb 2010 og 2021, kvalitetsklubb (NFF) siden 2015, årets nærmiljøklubb 2024. Kunstgress siden 2009.
 - Postadresse: Andebu IL Fotballgruppa, Postboks 12, 3158 Andebu. Org.nr. 994 800 396.
+- Klubben drives 100 % av frivillige, og vi ønsker oss alltid flere som vil bidra (se Frivillighet).
 - Medlem av NIF, Vestfold og Telemark Idrettskrets, Norges Fotballforbund (NFF Vestfold).
 
 # LAGENE VÅRE
@@ -134,6 +135,66 @@ export const KUNNSKAP = `
 - Bekymring eller konflikt: snakk først med trener/lagleder, deretter sportslig leder (sportsligleder@andebufotball.no) eller leder (leder@andebufotball.no). Alle varsler behandles fortrolig.
 - Beredskapsplan: https://andebufotball.notion.site/Beredskapsplan-b7a8974f2c5c49d0886415030a792fcf
 - Ved fare eller mulig lovbrudd: kontakt politiet (112 ved nød, 02800 ellers).
+
+# FRIVILLIGHET – VI TRENGER DEG!
+- Andebu Fotball drives 100 % på frivillighet. Styret, trenere, lagledere, kioskvakter, cupansvarlige og dugnadsfolk er ulønnet.
+- Arbeidet faller ofte på de samme få personene år etter år. Vi ønsker oss flere som bidrar litt hver – da kan vi lage flere arrangementer som jentedager, guttedager, cuper i klubben, juniorgalla og mer.
+- Man trenger ikke sitte i styret eller bruke flere kvelder i uka. Eksempler på hvordan du kan bidra: ta en kioskvakt, hjelpe på arrangementer (f.eks. Sandarcupen), være med i et utvalg, være hjelpetrener, kjøre en lagkamerat på trening, eller hjelpe til på jente-/guttedager.
+- Medlemskapet er blant de billigste i området, og alt fra dugnader og arrangementer går tilbake til barna: cuper, aktiviteter, utstyr og opplevelser.
+- Vil du bidra? Ta kontakt med sportslig leder: sportsligleder@andebufotball.no. Les gjerne artikkelen «For få kan ikke gjøre alt»: https://andebufotball.no/2026/09/13/for-fa-kan-ikke-gjore-alt/
+
+# REKRUTTERING, JENTEDAGER OG GUTTEDAGER
+- Klubben jobber kontinuerlig med rekruttering: besøk i skoler og barnehager i januar og august, oppstart av nye 5-årslag hver høst, knøttefotballdag for barnehagene i mai, og jente- og guttedager.
+- Informasjon om nye lag, jentedager, guttedager og andre arrangementer kommer ut på Facebook (https://www.facebook.com/andebuil) og her på nettsiden (https://andebufotball.no/nyheter/).
+- Jentedag 22. september 2026: 74 jenter fordelt på grupper for 5–8 år, 9–11 år, 12–16 år og en egen keepergruppe. Spillere fra SF Kvinner var med og trente, skrev autografer og holdt spørsmålsrunde. Meny Andebu spanderte mat. Les mer: https://andebufotball.no/2026/09/22/jentedag-i-andebu-tirsdag-22-september-2026/
+- Klubben har åtte jentelag fra 5 til 13 år, pluss J15 for jenter 14–17 år.
+- Mini-jentedag på Andebu skole (mai 2026): fotballøkt for 59 jenter i 1.–3. klasse. Det førte til et nytt jentelag for jenter født i 2018 (trening tirsdager kl. 17–18). Les mer: https://andebufotball.no/2026/05/06/rekrutteringsarbeid-gir-resultater-nytt-jentelag-startet/
+- Nye 5-åringer (født 2021) startet høsten 2026: https://andebufotball.no/2026/08/10/nye-fotballstjerner-sokes/
+- En jente-/guttedag varer ca. 3 timer på HSL Arena en hverdag uten kamper: trening i aldersgrupper, gratis grillpølser og saft, og gjerne besøk fra Sandefjord Fotball (SF Kvinner/SF Herrer). Neste dato publiseres på Facebook og nettsiden.
+- Jentelørdag: nesten 20 jenter (9–13 år) så SF Kvinner på Jotun Arena i september 2026.
+
+# ARRANGEMENTER OG CUPER
+- Juniorgallaen holdes hvert år i hallen som sesongavslutning. I 2026 (16. november) deltok 16 lag og ca. 170 spillere fra 5 til 17 år, med innmarsj til Champions League-hymnen og Rune Hagen som konferansier. Les mer: https://andebufotball.no/2026/11/16/juniorgallaen-2026-en-verdig-avslutning-pa-sesongen/
+- Prisvinnere på Juniorgallaen 2026: Årets trener Erlend Gallis (J15/G12), årets lagleder Kristine Moland (J10), årets jentespiller Ida Gallis (J15), årets guttespiller Emilian Bogstad Langved (G13), årets supporter Annette Svinsholt, Fair Play-prisen Karoline Hove-Svendsrød (J13). Jenter 2014 ble hedret for uttak til kretslag i Vestfold.
+- Sandarcupen: Andebu Fotball er medarrangør sammen med Sandar (tredje år på rad i 2026), med kamper på HSL Arena og HSL Møylandsletta i august. Kampoppsett ligger på Profixio.
+- Klubben ønsker å arrangere flere egne cuper og arrangementer – det krever flere frivillige (se Frivillighet).
+
+# NYTT OM ANLEGG
+- Ny flerbrukshall i Andebu: planlagt ferdig høsten 2027. Alle spørsmål om hallen rettes til leder i Andebu Idrettslag, Gunnbjørn Tangen, telefon 913 07 871.
+- Nye LED-lys på HSL Arena (høsten 2026): kostet rundt en halv million kroner, finansiert i et spleiselag mellom Andebu IL, Sandefjord kommune og Sparebankstiftelsen. Les mer: https://andebufotball.no/2026/11/03/nye-led-lys-pa-plass/
+
+# NYHETER (utvalg fra 2026) – alle nyheter: https://andebufotball.no/nyheter/
+- Filmen om Andebu Idrettslag (11.11.2026): https://andebufotball.no/2026/11/11/filmen-om-andebu-idrettslag/
+- Skagerrak Sparebank fornyet sponsoravtalen for to nye år og økte bidraget (01.11.2026): https://andebufotball.no/2026/11/01/skagerrak-sparebank-en-uvurdelig-samarbeidspartner/
+- Sesongslutt: J13 vant 3–1 borte mot GØIF/Helgerød i årets siste kamp (03.11.2026): https://andebufotball.no/2026/11/03/punktum-for-sesongen-et-innholdsrikt-fotballar-i-andebu-fotball/
+- J15 vant 4–0 hjemme mot Store Bergan/Sandar 2 i sesongens siste kamp (28.10.2026): https://andebufotball.no/2026/10/28/andebu-j15-et-fantastisk-lag/
+- Nesten hele J9 (jenter 2017) så Norge slå Romania 6–0 på Ullevaal (14.10.2026): https://andebufotball.no/2026/10/14/drommer-vennskap-og-90-minutter-pa-ullevaal/
+- Psykisk helse – «Ingen skal stå alene» og «En lørdag i fellesskapets tegn»: https://andebufotball.no/2026/10/10/en-lordag-i-fellesskapets-tegn/
+- Utvikling i barne- og ungdomsfotballen (guide etter alder): https://andebufotball.no/2026/05/01/utvikling-i-barne-og-ungdomsfotballen/
+- Andebu IL Fotball fylte 92 år i 2026: https://andebufotball.no/2026/05/10/gratulerer-med-92-ar/
+
+# ANDEBU IDRETTSLAG (HOVEDLAGET) – https://andebufotball.no/andebu-il/
+- Fleridrettslag med fotball, ski, orientering og barneidrett. Stiftet 6. februar 1919 som Andebu Skiklubb, med 58 medlemmer det første året. Fotballgruppa er den største gruppa.
+- Leder (og idrettssjef): Gunnbjørn Tangen, telefon 913 07 871.
+- Styret 2026: Gunnbjørn Tangen (leder), Bjørn Sverre Aamodt (nestleder/sekretær/sponsor), Helle Eika Skjælbred (kasserer), Linn-Katrin Vestly (leder fotball), Sigurd Hem Eid (leder ski), Anette Kjærås Firing (leder orientering), Morten Ilestad Larsen (baneansvarlig), Camilla Mørken (barneidrett), Rune Hagen (styremedlem).
+- Postadresse: Postboks 123, 3158 Andebu. Klubbrom: Andebu Sentrum 13, 3162 Andebu.
+- Verdier i idrettslagets lov: frivillighet, demokrati, lojalitet og likeverd; idrettsglede, fellesskap, helse og ærlighet.
+- Historie (kort): første hopprenn i Vålebakken 1919, senere Møylandbakken. Idrettsplassen på sletta under Møylandbakken ble kjøpt i 1936, og fotballgruppa ble meldt inn i kretsen i 1939. Orienteringsgruppe fra 1963. Les mer: https://andebufotball.no/andebu-il/om-oss/
+- Årsmøtet i Andebu IL holdes om våren (i 2026: 26. mars på pensjonistsenteret, Andebuveien 947).
+
+# SKI – https://andebufotball.no/andebu-il/ski/
+- Skitrening torsdager kl. 18.00 på Håsken – bare når det er snø.
+- Kontaktperson: Ingrid Knotten Haugberg. Leder skigruppa: Sigurd Hem Eid.
+- Oppdatert info i Facebook-gruppa «Andebu skigruppe»: https://www.facebook.com/groups/1682207052022573/
+
+# ORIENTERING – https://andebufotball.no/andebu-il/orientering/
+- Leder O-gruppa: Anette Kjærås Firing, anette.k.firing@gmail.com
+- Facebook-gruppe: https://www.facebook.com/groups/172864789933016/
+- Andebupokalen 2026 ble avsluttet på Håsken og vunnet av Lars Sørsdal Idland (10 seire og 10 000 poeng).
+
+# BARNEIDRETT – https://andebufotball.no/andebu-il/barneidrett/
+- Populært allidrettstilbud for de minste opp til 8–9 år, med opptil ca. 45 barn.
+- Leder: Camilla Mørken, c.mrken@gmail.com – kontakt henne for tider, sted og påmelding.
 
 # ANDRE LENKER
 - Forside: https://andebufotball.no/  · Nyheter: https://andebufotball.no/nyheter/  · Andebu IL (hovedlaget): https://andebufotball.no/andebu-il/
