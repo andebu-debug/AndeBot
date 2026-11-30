@@ -104,6 +104,38 @@ async function hentKamper() {
   }
 }
 
+// ---------- personer i klubben (trenere, lagledere, verv) fra fotball.no ----------
+let personCache = { tid: 0, tekst: "" };
+
+async function hentPersoner() {
+  if (Date.now() - personCache.tid < 12 * 3600_000 && personCache.tekst) {
+    return personCache.tekst;
+  }
+  try {
+    const svar = await fetch(
+      "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=524&underside=personer",
+      {
+        headers: { "User-Agent": "Mozilla/5.0 (Andebot for andebufotball.no)" },
+        signal: AbortSignal.timeout(6000),
+      }
+    );
+    if (!svar.ok) return "";
+    let tekst = htmlTilTekst(await svar.text());
+    // Hopp over menyen: start der personlisten begynner, hvis vi finner den
+    const start = tekst.search(/(Trener|Lagleder|Leder|Kontaktperson|Daglig leder)/);
+    if (start > 300) tekst = tekst.slice(Math.max(0, start - 300));
+    tekst = tekst.slice(0, 15000);
+    personCache = { tid: Date.now(), tekst };
+    return tekst;
+  } catch {
+    return "";
+  }
+}
+
+function sporOmPersoner(tekst) {
+  return /trener|lagleder|leder|kontakt|hvem|ansvarlig|oppmann|styre|person|ringe|e-post|epost|mail/i.test(tekst);
+}
+
 function sporOmTider(tekst) {
   return /kamp|trening|tren|bane|tid|når|spiller|hjemme|borte|helg|i dag|idag|i morgen|uke|mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag|kl\b|klokka|hall/i.test(
     tekst
@@ -192,6 +224,16 @@ export default async function handler(req, res) {
   const system = [
     { type: "text", text: lagInstruks(), cache_control: { type: "ephemeral" } },
   ];
+
+  if (sporOmPersoner(sisteSporsmal)) {
+    const personer = await hentPersoner();
+    if (personer) {
+      system.push({
+        type: "text",
+        text: `=== PERSONER I KLUBBEN (trenere, lagledere og verv per lag, fra fotball.no, hentet automatisk) ===\nBruk dette til å svare på hvem som er trener/lagleder for et lag. Oppgi navn og rolle. Del bare kontaktinfo som står her eller i klubbinformasjonen.\n${personer}`,
+      });
+    }
+  }
 
   if (sporOmTider(sisteSporsmal)) {
     const [kalender, kamper] = await Promise.all([hentBanekalender(), hentKamper()]);
