@@ -70,6 +70,7 @@
     '.send:disabled{background:#d5d8dd;cursor:default}' +
     '.send svg{width:16px;height:16px;fill:#fff}' +
     '.info{text-align:center;font-size:10.5px;color:#9aa0a8;padding:5px 0 2px}' +
+    '.info.laget{padding:0 0 2px;font-size:10px;color:#b4b9c0}' +
     '@media (max-width:500px){.vindu{right:0;bottom:0;width:100vw;max-width:100vw;height:100%;max-height:100%;border-radius:0}.vindu.apen~.knapp{display:none}}' +
     '</style>' +
     '<div class="vindu" role="dialog" aria-label="' + NAVN + '">' +
@@ -79,7 +80,8 @@
     '  <div class="liste"></div>' +
     '  <div class="bunn"><div class="felt"><textarea rows="1" placeholder="Skriv her…" maxlength="500"></textarea>' +
     '    <button class="send" aria-label="Send" disabled><svg viewBox="0 0 24 24"><path d="M12 4l-7 7h4.5v9h5v-9H19z"/></svg></button></div>' +
-    '    <div class="info">AI-assistent for Andebu Fotball · svar kan inneholde feil</div></div>' +
+    '    <div class="info">AI-assistent for Andebu Fotball · svar kan inneholde feil</div>' +
+    '    <div class="info laget">Laget av A. Wåle for Andebu 2026</div></div>' +
     '</div>' +
     '<button class="knapp" aria-label="Åpne ' + NAVN + '"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.5 1.2 4.7 3.2 6.3L4.5 21.5l4-2.1c1.1.3 2.3.5 3.5.5 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg></button>';
 
