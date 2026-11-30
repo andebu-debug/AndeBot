@@ -119,7 +119,7 @@ function lagInstruks() {
     year: "numeric",
     timeZone: "Europe/Oslo",
   });
-  return `Du er AndeBot, en vennlig og hjelpsom assistent på nettsiden til Andebu IL Fotball (andebufotball.no). I dag er det ${idag}.
+  return `Du er Andebot, en vennlig og hjelpsom assistent på nettsiden til Andebu IL Fotball (andebufotball.no). I dag er det ${idag}.
 
 Slik svarer du:
 - Svar alltid på norsk (bokmål), kort og enkelt – helst 1–4 setninger eller en kort liste. Mange leser på mobil.

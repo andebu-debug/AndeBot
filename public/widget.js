@@ -9,7 +9,7 @@
 
   var skript = document.currentScript || document.querySelector('script[src*="widget.js"]');
   var API = new URL("/api/chat", (skript && skript.src) || location.href).href;
-  var NAVN = (skript && skript.getAttribute("data-navn")) || "AndeBot";
+  var NAVN = (skript && skript.getAttribute("data-navn")) || "Andebot";
   var LOGO = (skript && skript.getAttribute("data-logo")) || "";
   var ROD = "#d71f26", BLA = "#2a57b4", MORK = "#1d2330";
   var LAGRING = "andebot-samtale";
@@ -108,7 +108,7 @@
   }
 
   function radBot(html) {
-    return '<div class="rad bot"><div class="meta"><div class="av">' + avatar + '</div>AI-assistent</div><div class="boble">' + html + "</div></div>";
+    return '<div class="rad bot"><div class="meta"><div class="av">' + avatar + '</div>' + NAVN + '</div><div class="boble">' + html + "</div></div>";
   }
 
   function tegn() {
