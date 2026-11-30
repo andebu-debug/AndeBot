@@ -48,16 +48,27 @@ export const KUNNSKAP = `
 - Spørsmål om faktura/betaling: kasserer@andebufotball.no
 - Les mer: https://andebufotball.no/informasjon/
 
-# KONTAKTPERSONER
-- Linn-Katrin Vestly – leder, dommeransvarlig, Fair Play-ansvarlig, kvalitetsklubbansvarlig, politiattest: leder@andebufotball.no
-- Andreas M. Wåle – sportslig leder, nestleder, rekruttering, jenteansvarlig, kampoppsett og treningstider, hjemmeside: sportsligleder@andebufotball.no
-- Cathrine Auglend – kasserer (faktura, kontingent, dommerregninger): kasserer@andebufotball.no
-- Une Cathrin Siltvedt – sekretær, kioskansvarlig, dugnadsansvarlig: sekreter@andebufotball.no
-- Asgeir Moland – utstyrsansvarlig/materialforvalter: utstyr@andebufotball.no
-- Bjørn Sverre Aamodt – sponsoransvarlig (sponsing, reklame, AILA): reklame@andebufotball.no
-- Rune Hagen – trenerveileder, spillerutvikler: trenerveileder@andebufotball.no
-- Brita Fredrikke Hynne Larsen – overganger, spillerregistrering, FIKS: styremedlem@andebufotball.no
-- Alle kontaktpersoner: https://andebufotball.no/informasjon/
+# KONTAKTPERSONER OG ROLLER – alle kontakter: https://andebufotball.no/informasjon/
+Hvem spør jeg om hva?
+- Bli med, nytt lag, hospitering, sportsplan, kampoppsett, treningstider, bane- og halltid, konflikter med trener: sportslig leder Andreas M. Wåle – sportsligleder@andebufotball.no
+- Klubbens daglige drift, politiattest, klubbdommer, Fair Play, kvalitetsklubb, koder og tilganger (porter, hall, klubbrom, Teams, Treningsøkta): leder Linn-Katrin Vestly – leder@andebufotball.no
+- Faktura, kontingent, betaling, dommerregninger og dommerkort: kasserer Cathrine Auglend – kasserer@andebufotball.no
+- Kiosk, dugnad, styremøtereferater: sekretær Une Cathrin Siltvedt – sekreter@andebufotball.no (kiosk: 936 06 184)
+- Drakter, baller, utstyr, førstehjelpsmappe, innkjøp: materialforvalter Asgeir Moland – utstyr@andebufotball.no
+- Sponsing, reklame, AILA-annonser, lagsponsorer: sponsoransvarlig Bjørn Sverre Aamodt – reklame@andebufotball.no
+- Trenerutvikling, trenerforum, hospitering, kurs for trenere: trenerveileder Rune Hagen – trenerveileder@andebufotball.no
+- Overganger til/fra andre klubber, spillerregistrering, FIKS, endringer i spillerlister: Brita Fredrikke Hynne Larsen – styremedlem@andebufotball.no
+- Baner og anlegg (HSL Arena/Sletta): anleggskontakt Morten Ilestad Larsen – mortenlarsen1980@outlook.com
+- Den nye hallen og Andebu Idrettslag (hovedlaget): leder Gunnbjørn Tangen – 913 07 871
+Rollene i detalj:
+- Leder (Linn-Katrin Vestly): klubbens ansikt utad, daglig drift, leder styremøter, representerer fotballgruppa i hovedstyret, søknadsfrister. Også dommeransvarlig (rekruttering og rullering av dommere, dommerkurs for G13/J13 med NFF Vestfold, utstyr til klubbdommere), Fair Play-ansvarlig (kampvertordning, Fair Play-skole fra 13 år, foreldrefri sone ved innbytterbenkene) og kvalitetsklubbansvarlig.
+- Nestleder og sportslig leder (Andreas M. Wåle): kontaktperson for lagene, skaffer trenere og lagledere, ansvarlig for sportsplanen sammen med trenerveileder, kampoppsett og treningstider på baner og i hall, rekrutteringsansvarlig (nye lag, info til foresatte, første foreldremøte), jenteansvarlig og hjemmesideansvarlig.
+- Kasserer (Cathrine Auglend): kontakt mot regnskapsfirma, inn- og utbetalinger, treningsavgift og fakturaer, skyggeregnskap for lagene, kioskregnskap.
+- Utstyrsansvarlig (Asgeir Moland): eiendeler og utstyr, kontakt mot Sport 1 Revetal, innkjøp til lagene, juniorgallaen.
+- Sekretær (Une Cathrin Siltvedt): saksliste og protokoll for styremøter, dugnadsansvarlig og kioskansvarlig.
+- Styremedlem (Brita Hynne Larsen): FIKS og registrering, overganger, politiattester for alle med verv, kontroll av medlemslister.
+- Trenerveileder (Rune Hagen): veileder trenerne, hospitering, kompetansekartlegging, sportsplanen, trenerforum, veiledning av barne- og ungdomslag.
+- Regnskapsfører: Stokke Regnskapskontor (felles@rsks.no).
 
 # BANER, TRENINGSTIDER OG KAMPER
 - Baner: HSL Arena (11er-bane, kunstgress, kiosk og klubbhus) og HSL Sletta. Innendørs: Andebuhallen.
@@ -70,27 +81,131 @@ export const KUNNSKAP = `
 - Booke klubbrommet: trenere og lagledere booker selv i Hoopit (Kalender → Ny aktivitet → velg gruppe → «Enkel» → sted «Klubbrom»).
 - Andebuhallen bookes i BookUp (ansvarlige: Linn-Katrin Vestly og Andreas M. Wåle).
 
-# SPORTSPLAN (kortversjon) – hele sportsplanen: https://andebufotball.no/kvalitetsklubb/
-- Barnefotball 6–12 år: «flest mulig, lengst mulig». All aktivitet med ball, alle skal bli sett, ingen topping av lag, ingen penger eller individuelle prestasjonsbelønninger.
-- Differensiering skjer innenfor laget, ikke i faste nivågrupper. Ekstratilbud (årsklassen over) kan gis fra 10 år.
-- Hospitering: hovedsakelig fra 13 år, godkjennes av sportslig ledelse og avtales med foresatte. Jenter kan hospitere på guttelag.
-- Spilletid: alle som møter til kamp skal spille minst 50 % (barn). 13–15 år: minst første omgang. 16 år+: minst 30 minutter.
-- Spillform: 6–7 år 3er uten keeper; 8–9 år 5er; 10–11 år 7er; 12–13 år 9er; fra 14 år 11er.
-- Påmelding til serie: 1. mars (barn), 1. februar (fra 13 år).
-- Cuper: laget velger selv, klubben dekker påmelding til inntil 3 cuper per lag per år. Reisegrenser: fra 6 år inntil 1 time, fra 9 år inntil 2 timer, fra 11 år Norge og Norden, fra 13–14 år kan utenlandscup godkjennes av sportslig ledelse.
-- Overårige: hovedregel er å spille i egen årsklasse.
-- Overganger: går via overgangsansvarlig (styremedlem@andebufotball.no) med sportslig leder på kopi. Prøvespill maks 14 dager og bare med skriftlig tillatelse. Overgang skjer i FIKS.
-- Kompetansekrav trenere: Grasrottrener delkurs 1 (fra 13 år også delkurs 3).
-- Planlegging av økter: Treningsøkta https://www.treningsokta.no
+# SPORTSPLAN (revidert 3.2.2026) – hele sportsplanen på nettsiden: https://andebufotball.no/kvalitetsklubb/
+Sportsplanen er klubbens sportslige styringsdokument. Sportslig leder oppdaterer den årlig, og avvik håndteres av sportslig utvalg. Den evalueres minst én gang i året.
 
-# KLUBBHÅNDBOK (kortversjon) – hele håndboka: https://andebufotball.notion.site/Klubbh-ndbok-Andebu-Fotball-9716d1c1bd1f48a0b5dcc3c28ecb5920
-- Også på nettsiden under Kvalitetsklubb: https://andebufotball.no/kvalitetsklubb/
-- Årsmøte i februar/mars. Stemmerett: fylt 15 år, medlem i minst én måned og betalt kontingent.
-- Politiattest: kreves for alle med verv overfor mindreårige. Søkes gratis hos politiet, vises til leder, gyldig i 3 år.
-- Reiser: én hovedansvarlig reiseleder. Barn under 10 år skal ha med foresatt ved overnatting.
-- Dugnad er frivillig, men kan pålegges i særlige tilfeller (f.eks. kiosk). Lagskasse på privat konto er ikke tillatt. Private sponsorer til lag: 70 % til laget, 30 % til klubben (sponsoransvarlig må informeres).
-- Foreldrevettregler: støtt klubben, møt opp, oppmuntre alle spillere, ha ansvar for kampmiljøet, respekter trener og dommer, husk at det er barnet som spiller.
-- Bildebruk: automatisk samtykke for bilder fra trening/kamp på klubbens kanaler. Foresatte kan reservere seg når som helst (kontakt treneren). Retningslinjer: https://andebufotball.notion.site/Retningslinjer-for-foto-og-video-30319d35f59f8048bbb8ea8616f11b67
+## Verdier og Fair Play i sportsplanen
+- Visjon: fotball skal være gøy for alle. Retningslinjer for hilsing, respekt, høflighet, innsats og positiv opptreden.
+- Fair Play-ansvarlig og sportslig utvalg behandler disiplinærsaker (gjentatt grov munnbruk etter advarsel, sjikane, trusler, fysisk mishandling). Karantene fra krets/NFF i 3–6 kamper kan være aktuelt. Mobbing, vold og rasisme tolereres ikke.
+- Barnefotball (6–12 år): ingen penger eller prestasjonsbaserte belønninger, heller ikke for oppmøte. Eventuelle belønninger skal gjelde hele laget. NFFs retningslinjer: https://www.fotball.no/barn-og-ungdom/retningslinjer-for-barne--og-ungdomsfotball/
+
+## Tilbud og mestring
+- Tilbud til alle gutter og jenter fra siste barnehageår og så lenge de ønsker. Mål: flest mulig, lengst mulig.
+- I barnefotball skal all aktivitet skje med ball, og alle skal bli sett på trening og kamp. Ros mye, tilpass utfordringer til nivå, og lær spillerne å takle både tap og seier.
+
+## Differensiering og nivå
+- Differensiering skjer INNENFOR laget, ikke gjennom faste nivågrupper. Faste grupper over lang tid regnes som seleksjon, og det skal ikke skje i barnefotballen.
+- Differensiering i øvelser kan skje gjennom tid og rom, betingelser, ulikt repertoar, individuell veiledning, valg av med- og motspillere og tilpasset tilbakemelding.
+- Ingen topping av lag i barnefotball (12 år og yngre). Lagene skal ha jevnbyrdige kamper, og resultater skal ikke være ledende.
+- Ekstratilbud (trene/spille med årsklassen over) kan tilbys fra 10 år. Kriterier: modning, Fair Play og treningsiver. Tilbudet skal ikke være eksklusivt.
+- Ved spill i eldre årsklasser prioriteres jevnbyrdighet framfor stoppeklokkeprinsippet – dette skal kommuniseres på forhånd.
+- Fra 13 år (ungdomsfotball) kan tilbudet spisses mer for de ekstra motiverte, og nivåinndelte lag kan forekomme. Utviklingen til hver spiller prioriteres foran lagets resultater.
+- Samarbeid med andre klubber er mulig når et lag ikke kan stilles alene. Klubben skal «alltid være på tilbudssiden».
+
+## Hospitering (trene/spille på et annet lag, f.eks. årsklassen over)
+- Hovedsakelig aktuelt fra 13 år, men kan brukes i barnefotball for de mest motiverte spillerne. Jentespillere kan hospitere på guttelag.
+- Hospitering skal godkjennes av sportslig ledelse, avtales mellom trenerne på begge lag og kommuniseres med foresatte.
+- Det er for den mest ivrige og modne spilleren – ikke for «de beste» i flertall. Å sende opp halve laget regnes som feil bruk.
+- Fra 14–15 år kan hospitering også legges til rette i andre klubber. NFFs retningslinjer for belastning må følges.
+- Spør om hospitering? Snakk med lagets trener først, deretter sportslig leder (sportsligleder@andebufotball.no) eller trenerveileder (trenerveileder@andebufotball.no).
+
+## Spilletid
+- Barnefotball: alle som møter til kamp skal spille minst 50 % av kampen. Over sesongen skal spilletiden være tilnærmet lik (de som møter jevnlig på trening kan få litt mer).
+- 13–15 år: laget skal sikre minst første omgang for alle i troppen.
+- 16 år og eldre: minst 30 minutter.
+- Enkeltkamper kan avvike, og da skal treneren forklare valget.
+
+## Aldersgrupper
+- 6–7 år: 3er uten keeper, lag på 9–10 spillere, påmelding 1. mars, 1 lagtrening i uka (ekstratilbud utenom sesong), fotballsøndager.
+- 8–9 år: 5er med keeper (4+1), 9–10 spillere, påmelding 1. mars, 1 lagtrening (2 anbefales), fotballsøndager.
+- 10–11 år: 7er med keeper (6+1), 9–10 spillere, påmelding 1. mars, 1–2 treninger, fotballsøndager.
+- 12 år: 9er med keeper (8+1), ca. 12–14 spillere, påmelding 1. mars, 1–3 treninger, hospitering skal legges til rette.
+- 13 år: 9er med keeper, 12–14 spillere, påmelding 1. februar, 2–3 treninger.
+- 14–15 år: 11er med keeper (10+1), 14–18 spillere, påmelding 1. februar, 2–3 treninger, cuper utenom sesong anbefales.
+- 16–19 år: 11er, 14–18 spillere, påmelding 1. februar, 3–5 økter à 60–90 min (minst én ressursøkt); i sesong 2 økter + kamp.
+
+## Cuper og reiser
+- Laget velger selv cuper. Fotballgruppa dekker påmelding for inntil 3 cuper per lag per år.
+- Reisegrenser: fra 6 år egen kommune, nabokommune eller inntil 1 times reise; fra 9 år inntil 2 timer; fra 11 år Norge og Norden; fra 13–14 år kan utenlandscuper godtas.
+- Utenlandscuper må godkjennes av sportslig ledelse. Reiser bør planlegges slik at alle har råd.
+
+## Overårige spillere
+- Hovedregel: spill i egen årsklasse. Unntak ved spillermangel, sosiale/fysiske/utviklingsmessige behov, eller godkjenning fra kretsen i seriespill. Regler: https://www.fotball.no/kretser/vestfold/aktivitet/ofte-stile-sporsmal-kamp_serie/bruk-av-overarige-spillere/
+
+## Overganger og prøvespill
+- Henvendelser til andre klubber går via overgangsansvarlig (styremedlem@andebufotball.no) med sportslig leder på kopi. Trenere og lagledere kan ikke selv kontakte spillere i andre klubber.
+- Før kontakt med spiller i annen klubb skal nåværende klubb varsles skriftlig.
+- Prøvespill: bare når treningsavgift og kontingent for siste tre år er betalt, maks 14 dager i første omgang, og spilleren er bare forsikret med skriftlig tillatelse fra moderklubben.
+- Overganger skjer elektronisk i FIKS. Klubbytte midt i sesong bør unngås og tas opp med sportslig ledelse. Mer: https://www.fotball.no/lov-og-reglement/overganger/
+
+## Trening og aktivitet
+- Treneren er veileder: bruk åpne og ledende spørsmål. Høy aktivitet, få køer, mest mulig ballbruk. Trening skal ligne kamp – smålagsspill er hovedformen. Ha tema, læringsmomenter og plan B, og vær forberedt. Trening skal være gøy!
+- Kompetansekrav: 6–12 år Grasrottrener delkurs 1; fra 13 år delkurs 1 og 3. Målet er at alle trenere tar Grasrottrenerkurset. Trenerforum minst tre ganger i året.
+- Foreldremøte før hver sesong (verdier, kjøreregler, Fair Play, årsplan, kommunikasjon). Lag fra 13 år lager egen årsplan.
+- Verktøy: Treningsøkta (øktplaner, banefordeling, spillerlister): https://www.treningsokta.no. NFFs skoleringsplaner og Landslagsskolen: https://www.fotball.no/barn-og-ungdom/landslagsskolen/
+- Anbefalt lesing for trenere fra 12 år: «Mot det ferdige spillet» (NFF).
+- Utviklingsartikkel om barne- og ungdomsfotball etter alder: https://andebufotball.no/2026/05/01/utvikling-i-barne-og-ungdomsfotballen/
+
+# KLUBBHÅNDBOK (revidert 3.2.2026) – hele håndboka: https://andebufotball.no/kvalitetsklubb/ (også i Notion: https://andebufotball.notion.site/Klubbh-ndbok-Andebu-Fotball-9716d1c1bd1f48a0b5dcc3c28ecb5920)
+Håndboka er klubbens arbeidsverktøy, laget etter NFFs kvalitetsklubbkonsept med innspill fra trenere, spillere og foresatte.
+
+## Verdier, visjon og mål
+- Visjon: fotball skal være gøy for alle. NFFs verdier: trygg, inkluderende og modig. Idrett og alkohol hører ikke sammen.
+- Barnefotball 6–12 år: «flest mulig, lengst mulig», på barnas premisser (trygghet, venner, mestring, valg). Ungdomsfotball 13–17 år: samme mål, men tilbudet spisses for de ekstra motiverte.
+- Fair Play: hilsen før og etter kamp, kampvert med gul vest på barne- og ungdomskamper. Grønt kort-prosjekt siden 2024.
+
+## Organisasjon og styre
+- Organiseringen vedtas årlig på årsmøtet. Styret: leder, nestleder, sportslig leder, utstyrsansvarlig, kasserer, styremedlem, sekretær og sponsoransvarlig.
+- Styremøter minst 8 ganger i året i klubbhuset på HSL Arena. Vedtaksført ved flertall; ved stemmelikhet avgjør møteleder. Styret skal gjenspeile medlemmene i alder, kjønn og kompetanse. Styremedlemmer anbefales kurset Fotballeder 1.
+- Andebu IL er et fleridrettslag og juridisk enhet; fotballgruppa har eget budsjett og driver det daglige.
+- Organisasjonskart og dokumenter: https://andebufotball.sharepoint.com/:f:/s/TestAndebuFotball/Eq6AL-7ZneRFi9EofqXgumwBfgR9uVCjR30GLZtoPAIk2w?e=Mb0q7e
+
+## Årshjul og årsmøte
+- Rekruttering i januar og august, oppstart nye lag i august, knøttefotballdag for barnehagene i mai. NIF-årshjulet: https://aarshjulet.nif.no/arshjul?w=uc10f3b098
+- Årsmøte i februar/mars. Stemmerett og valgbarhet: fylt 15 år, medlem i minst én måned og betalt kontingent. Bare foreldre med gyldig medlemskap kan stemme. Innkalling og protokoll publiseres på nettsiden.
+
+## Medlemskap
+- Medlemmer registreres i Min Idrett (offisiell medlemsregistrering og grunnlag for tilskudd). Foresatte aktiverer barnas profiler. Kontingent betales via KlubbAdmin og fastsettes av årsmøtet.
+- Man kan ikke ha ubetalt regning i en annen klubb når man melder seg inn. Medlemskap gjelder fra betalt kontingent. Utmelding skjer skriftlig.
+- Skylder man kontingent i mer enn ett år kan man strykes; etter to år avsluttes medlemskapet.
+
+## Trygge rammer og varsling
+- Minst én temakveld i året (f.eks. Eat Move Sleep, seksuelle overgrep, doping, alkohol, trafikk, kampfiksing, mobbing og rasisme, skader og forsikring).
+- Varsling: til trener, lagleder, sportslig leder eller styreleder. Alle varsler behandles fortrolig. Konflikter løses gjennom dialog; NFF Vestfold kan bistå. Lovbrudd meldes til politiet.
+- Alle med verv: aldri alene med et barn i et rom eller en bil.
+- Beredskapsplan: https://andebufotball.notion.site/Beredskapsplan-b7a8974f2c5c49d0886415030a792fcf
+
+## Reiser
+- Hver reise (cup, samling, turnering) har én hovedansvarlig reiseleder fra avreise til hjemkomst.
+- Barn under 10 år skal ha med foresatt på reiser med overnatting, med mindre annet er avtalt. Foreldre som følger mindreårige på utenlandsreise må ha politiattest.
+
+## Roller – hva forventes av deg?
+- Spiller: kjenn visjon, verdier, Fair Play-kontrakt, medlemskap, dugnad og plikter.
+- Forelder: kjenn medlemskap, forsikring, politiattest, dugnad og foreldrevettreglene (støtt klubben, møt opp, oppmuntre alle, ta ansvar for kampmiljøet, respekter trener og dommer, husk at det er barnet som spiller).
+- Trener: representer klubben, ha sportsplanen i bunn, delta på trenerforum, ha politiattest. Treneren har det sportslige ansvaret.
+- Lagleder: administrasjon (navnelister, påmelding, kontingent, reiser, dugnadsinnkalling, Facebook/Spond/Hoopit, kampvert, FIKS for ungdom/voksne). Det sportslige er treners ansvar.
+
+## Politiattest
+- Kreves av alle (frivillige og ansatte) med tillits- eller ansvarsforhold overfor mindreårige eller personer med utviklingshemming – trenere, lagledere, styre osv.
+- Søk selv hos politiet (elektronisk via politiet.no for over 18 år). Vis attesten til politiattestansvarlig, som noterer dato – du beholder attesten selv.
+- Gyldig i 3 år, gratis å søke. Ingen uten gyldig politiattest skal ha trenerrolle.
+
+## Dugnad og utstyr
+- Dugnad er frivillig, men kan pålegges i særlige tilfeller (f.eks. kiosk og lagdugnad til cup) hvis alternativet er at aktiviteten legges ned.
+- Utstyrsavtale med Sport 1 Revetal (Ditt Klubbhus): 20 % rabatt for medlemmer, klubbuke to ganger i året med 30 % rabatt. Innkjøp fra klubb eller lagkasse må godkjennes på forhånd. Drakter leveres inn og deles ut årlig – avtal med materialforvalter.
+
+## Økonomi
+- Bærekraftig økonomi; styret gjennomgår økonomien minst to ganger i året. Innkreving går alltid til klubbens kontoer, aldri private.
+- Lagskasse på privat bankkonto er ikke tillatt – all økonomi føres i klubbens regnskap.
+- Private sponsorer til lag: laget beholder 70 %, klubben 30 %. Bare hovedstyret kan inngå sponsoravtaler.
+
+## Antidoping
+- Klubben tar avstand fra doping og anbefales å være Rent idrettslag. Antidoping Norge: https://www.antidoping.no
+
+## Tilganger og kommunikasjon
+- Andebuhallen: kodebrikker eies av Sandefjord kommune – kontakt leder. HSL Arena og HSL Sletta: kodelås på porter og bod – koden får du av leder. Klubbrommet: GSM-styrt dør – tilgang via leder.
+- Styre og utvalg bruker @andebufotball.no-adresser; dokumenter lagres på klubbens Teams/SharePoint. Mangler du tilgang: leder@andebufotball.no
+- Rollebeskrivelser og dokumenter: https://andebufotball.sharepoint.com/:f:/s/TestAndebuFotball/IgAjqN8eN-OURaLDbIsFNrpKAXlfP40cRuO4z1rNuJfH2Mg?e=Mb9iMw
 
 # SKADE OG FORSIKRING
 - Barn 0–12 år er forsikret gjennom NIF (Gjensidige) i klubbens regi.
@@ -100,11 +215,15 @@ export const KUNNSKAP = `
 - Hjertestartere: HSL Arena på veggen til traktorgarasjen mot idrettshallen; HSL Sletta på siden av garasjen mot treningsparken. Nøkkel i glassboksen ved siden av.
 - Nødnummer: 113 medisinsk, 112 politi, 110 brann, 116 117 legevakt.
 
-# KLUBBDOMMER
-- Klubbdommere i barnefotball bestilles av trenerteam i dommerappen Fløyta: https://andebudommer.vercel.app (instruks: https://andebufotball.notion.site/Bestilling-av-dommer-i-barnefotballen-for-trenerteam-i-AIL-40119d35f59f8023998be462ca5d243b)
-- Honorar: 100 kr per kamp, 200 kr for 9er-kamper. Fyll ut dommerkort (ligger i boden) og send til kasserer.
-- Dommervester og klokke ligger i boden/garderoben. Fløyte fås av dommeransvarlig (leder@andebufotball.no).
-- Vil du bli klubbdommer? Kontakt dommeransvarlig: leder@andebufotball.no. Dommerkurs for G13/J13 holdes med NFF Vestfold.
+# KLUBBDOMMER OG DOMMERE
+- Klubbdommere dømmer kampene i barnefotballen på hjemmebane. Ungdom fra 13 år kan ta dommerkurs (holdes for G13/J13 sammen med NFF Vestfold) og tjene penger som klubbdommer.
+- Honorar: 100 kr per kamp, 200 kr for 9er-kamper. Fyll ut dommerkort (ligger i boden/garderoben) og lever/send til kasserer – skriv tydelig, uleselige kort avvises. Trener/lagleder fyller ut dommerskjemaet slik at honoraret blir riktig.
+- Bestilling: trenerteam i Andebu IL bestiller klubbdommer i dommerappen Fløyta: https://andebudommer.vercel.app (innlogging kun for trenerteam). Instruks: https://andebufotball.notion.site/Bestilling-av-dommer-i-barnefotballen-for-trenerteam-i-AIL-40119d35f59f8023998be462ca5d243b
+- Instruks for klubbdommer: 1) møt i god tid, 2) kle deg som dommer – sorte dommervester ligger i boden/garderoben, 3) fløyte fås av dommeransvarlig, dommerklokke ligger i boden, 4) hils på begge lag og sørg for Fair Play-hilsen, 5) takk for kampen, 6) ved upassende tilrop fra publikum eller trenere: meld fra til sportslig leder eller dommeransvarlig, 7) sett lånt utstyr tilbake i boden, 8) fyll ut dommerkort.
+- I ungdoms- og voksenfotball sender laglederen dommerregningen videre til kasserer.
+- Vil du bli klubbdommer, eller har du spørsmål om dommere? Kontakt dommeransvarlig Linn-Katrin Vestly: leder@andebufotball.no
+- Respekter dommerens avgjørelser – særlig unge dommere. Klubben er avhengig av dommere for å kunne spille kamper.
+- Dokumenter for klubbdommere: https://andebufotball.sharepoint.com/:f:/s/TestAndebuFotball/Ev8KLSvbuWJOkQ3d1P3mu60BYzBvmWe1UVNHYP4DBpW9zA?e=kaUJfG
 
 # KIOSK, KAMPVERT OG DUGNAD
 - Kiosken på HSL Arena skal være åpen på kampdager og drives av foresatte (vafler, kaffe, brus). Møt ca. 30 min før kamp.
